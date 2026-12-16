@@ -14,7 +14,7 @@ Custom nodes, tools and apps for [ComfyUI](https://github.com/comfyanonymous/Com
 | Project | What it does | Stars |
 | --- | --- | ---: |
 | [**ComfyUI_PromptManager**](https://github.com/ComfyAssets/ComfyUI_PromptManager) | Professional prompt management system for ComfyUI with advanced search, tagging, star ratings, and integrated image galleries. | 195 |
-| [**ComfyUI-KikoTools**](https://github.com/ComfyAssets/ComfyUI-KikoTools) | Simple tools for ComfyUI | 23 |
+| [**ComfyUI-KikoTools**](https://github.com/ComfyAssets/ComfyUI-KikoTools) | Simple tools for ComfyUI | 24 |
 | [**ComfyUI_Selectors**](https://github.com/ComfyAssets/ComfyUI_Selectors) | ComfyUI_Selectors provides custom nodes that centralize commonly shared parameters—such as scheduler, steps, config, and sampler—and allow you to link these settings to multiple nodes in your workflow. | 10 |
 | [**ComfyUI-KikoStats**](https://github.com/ComfyAssets/ComfyUI-KikoStats) | Helpful at a glance stats in ComfyUI | 9 |
 | [**kiko-downloader**](https://github.com/ComfyAssets/kiko-downloader) | A node for downloading models, loras, upscalers, you name it! | 4 |
@@ -24,7 +24,7 @@ Custom nodes, tools and apps for [ComfyUI](https://github.com/comfyanonymous/Com
 
 | Project | What it does | Stars |
 | --- | --- | ---: |
-| [**kiko-flux2-prompt-builder**](https://github.com/ComfyAssets/kiko-flux2-prompt-builder) | A lightweight JSON-style prompt builder for FLUX 2, with camera, lens, lighting, and style presets. | 70 |
+| [**kiko-flux2-prompt-builder**](https://github.com/ComfyAssets/kiko-flux2-prompt-builder) | A lightweight JSON-style prompt builder for FLUX 2, with camera, lens, lighting, and style presets. | 69 |
 | [**kiko-trainer**](https://github.com/ComfyAssets/kiko-trainer) | A fast, friendly desktop-style UI for training FLUX LoRAs locally. | 4 |
 | [**Kiko-Creator**](https://github.com/ComfyAssets/Kiko-Creator) | A simple react based stable diffusion inference UI, uses ComfyUI under the covers. | 3 |
 | [**ComfyUI-KikoCharSheet**](https://github.com/ComfyAssets/ComfyUI-KikoCharSheet) | ComfyUI nodes for MiniMax H3: pick a portrait, a costume and poses from in-node galleries, with English names and your own uploads. | 2 |
