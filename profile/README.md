@@ -27,9 +27,9 @@ Custom nodes, tools and apps for [ComfyUI](https://github.com/comfyanonymous/Com
 | [**kiko-flux2-prompt-builder**](https://github.com/ComfyAssets/kiko-flux2-prompt-builder) | A lightweight JSON-style prompt builder for FLUX 2, with camera, lens, lighting, and style presets. | 69 |
 | [**kiko-trainer**](https://github.com/ComfyAssets/kiko-trainer) | A fast, friendly desktop-style UI for training FLUX LoRAs locally. | 4 |
 | [**Kiko-Creator**](https://github.com/ComfyAssets/Kiko-Creator) | A simple react based stable diffusion inference UI, uses ComfyUI under the covers. | 3 |
+| [**ComfyAssets-Toolkit**](https://github.com/ComfyAssets/ComfyAssets-Toolkit) | Shared UI controls and test infrastructure for ComfyAssets custom nodes | 2 |
 | [**ComfyUI-KikoCharSheet**](https://github.com/ComfyAssets/ComfyUI-KikoCharSheet) | ComfyUI nodes for MiniMax H3: pick a portrait, a costume and poses from in-node galleries, with English names and your own uploads. | 2 |
 | [**atk-mcp**](https://github.com/ComfyAssets/atk-mcp) | MCP server for the AI Toolkit web UI: look at LoRA trainings, plan them and run them with grants | 1 |
-| [**ComfyAssets-Toolkit**](https://github.com/ComfyAssets/ComfyAssets-Toolkit) | Shared UI controls and test infrastructure for ComfyAssets custom nodes | 1 |
 | [**fizgig-mcp**](https://github.com/ComfyAssets/fizgig-mcp) | MCP server for a running Fizgig: review LoRA training, compare checkpoints, check datasets and plan training | 1 |
 
 <!-- repos:end -->
